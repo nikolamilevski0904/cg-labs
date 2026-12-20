@@ -1,6 +1,6 @@
 # Computer Graphics labs (SEEU)
 
-Seven three.js labs in one Vite project.
+Eleven three.js labs in one Vite project.
 
 ## Run
 
@@ -19,3 +19,7 @@ npm run build    # production build into dist/
 | 5 | `/lab5/` and `/lab5/gltf.html` | Octahedron from BufferGeometry (F toggles non-indexed), see `lab5/LAB5.md`; GLTF viewer |
 | 6 | `/lab6/` | PLY model x3 with perspective / orthographic cameras (Space switches) |
 | 7 | `/lab7/` | Raycaster picking, hover and dragging on the floor, see `lab7/LAB7.md` |
+| 8 | `/lab8/` | Depth visualizer (MeshDepthMaterial, z-fighting, near/far, logarithmic depth buffer), see `lab8/README.md` |
+| 9 | `/lab9/` | Lights, shadows (bias / acne), Flat vs Lambert vs Phong, SpotLight, see `lab9/README.md` |
+| 10 | `/lab10/` | Colour management, tone mapping, HSV by hand, see `lab10/README.md` |
+| 11 | `/lab11/` | Textures: wrap / filters, die with manual UVs, Earth with normal map, see `lab11/README.md` |
