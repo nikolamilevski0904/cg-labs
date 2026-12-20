@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Lab 10 - Color management, HDR, HSV</title>
+  <style>
+    body { margin: 0; overflow: hidden; }
+    #labels { position: fixed; left: 0; right: 0; bottom: 8px; display: flex; pointer-events: none; }
+    #labels div { flex: 1; text-align: center; }
+    #labels span { display: inline-block; padding: 3px 10px; font: 13px sans-serif; color: #fff;
+      background: rgba(0, 0, 0, 0.7); border-radius: 4px; }
+    #swatch { position: fixed; left: 12px; bottom: 12px; padding: 8px 12px; font: 13px monospace; color: #fff;
+      background: rgba(0, 0, 0, 0.7); border-radius: 4px; display: none; white-space: pre; }
+    #swatch i { display: block; width: 120px; height: 40px; margin-bottom: 6px; border: 1px solid #fff; }
+  </style>
+</head>
+<body>
+<div id="labels"></div>
+<div id="swatch"><i></i><b></b></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
